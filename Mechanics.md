@@ -38,7 +38,7 @@ The camera will be in the first person, giving the player the possibility to mov
 **Moving of the camera:**
 
 
-![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/Contro_movements.PNG)
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/control_camera.PNG)
 
 
 

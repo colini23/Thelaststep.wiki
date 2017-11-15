@@ -1,10 +1,18 @@
 ## Basic mechanics
 
-**Moving:** the player will be able to move in all directions.
+**Moving:** 
 
-**Move the camera:** the player will be able to move the camera in all directions.
+The player will be able to move in all directions.
 
-**Collect objects:** the player will be able to pick the objects 
+**Move the camera:** 
+
+
+The player will be able to move the camera in all directions.
+
+**Collect objects:** 
+
+
+The player will be able to pick the objects 
 
 
 

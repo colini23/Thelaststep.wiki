@@ -13,44 +13,44 @@ MOUSE to move and select option/button.
 
 
 
-Screens
+## Screens
 
 
 
-Title Screen Mockup/Intro
-
-
-
-
-
-Main Menu
+## Title Screen Mockup/Intro
 
 
 
 
 
-
-
-
-Options Screen
+## Main Menu
 
 
 
 
 
 
-Level Selection Screen
+
+
+## Options Screen
+
+
+
+
+
+
+## Level Selection Screen
 
 
  
 
-Screens flow
+## Screens flow
 
 
 
 
 
-Screens main buttons
+## Screens main buttons
 
 
 

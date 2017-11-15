@@ -15,4 +15,12 @@ The player will be able to move the camera in all directions.
 The player will be able to pick the objects 
 
 
+## Cameras 
+
+
+the camera will be in the first person, giving the player the possibility to move freely to observe and see the whole area
+
+
+
+
 

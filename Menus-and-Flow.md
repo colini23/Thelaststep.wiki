@@ -26,6 +26,7 @@ MOUSE to move and select option/button.
 ## Main Menu
 
 
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/start_menu.png)
 
 
 
@@ -34,6 +35,8 @@ MOUSE to move and select option/button.
 
 ## Options Screen
 
+
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/options_menu.png)
 
 
 

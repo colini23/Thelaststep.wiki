@@ -40,14 +40,18 @@ MOUSE to move and select option/button.
 
 
 
-
-
-## Level Selection Screen
-
-
  
 
 ## Screens flow
+
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/Diagram_menu.png)
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/Diagrama_opciones.png)
+
+
 
 
 

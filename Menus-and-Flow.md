@@ -55,7 +55,16 @@ MOUSE to move and select option/button.
 
 
 Exit Game Button.
+
+
 Back Button.
+
+
 Main Selection Buttons.
+
+
 Options and selection buttons.
-Graphics buttons: 3 types of graphic selections placed in secuence that when you selec them, the one that's been selected changes to a brighter color.
+
+
+Graphics buttons: 3 types of graphic selections
+

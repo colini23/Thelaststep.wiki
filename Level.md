@@ -38,3 +38,10 @@ Room with futuristic appliances, kitchen utensils and neon lueces entering throu
 
 
 Room that is unlocked by getting the 2 cards
+
+
+
+## Collect tracks
+
+
+There will be 3 different tracks in the apartment, if we get all of them, it will take us to unlock a secret door that is inside the apartment.

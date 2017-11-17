@@ -8,4 +8,4 @@ It's a rainy day in Manhattan, all the tracks have taken you here, your last ste
 
 Designer - Victor Lizaldre 
 
-victorlizal23@gmail.com
+Contact - victorlizal23@gmail.com

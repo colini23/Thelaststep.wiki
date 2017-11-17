@@ -1,1 +1,1 @@
-## History of Manhattan.
+## History of Manhattan

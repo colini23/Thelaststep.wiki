@@ -22,7 +22,7 @@ MOUSE to move and select option/button.
 ## Title Screen Mockup/Intro
 
 
-https://github.com/colini23/Thelaststep/blob/master/WikiResources/mockup_1.png
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/mockup_1.png)
 
 
 

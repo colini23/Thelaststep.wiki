@@ -2,7 +2,7 @@ The first level starts inside an elevator that will take us to the 32nd floor, w
 This level consists of two areas, the corridor and the apartment that is divided into 5 rooms.
 
 
-![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/mapa.png)
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/map.png)
 
 
 

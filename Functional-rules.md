@@ -24,7 +24,7 @@
 * The game ends when we open the door of the hidden room
 
 
-## Reglas Constitutivas
+##  Condition of victory 
 
 
-* Condition of victory The game ends when we pick up the 2 cards and open the door that is closed
+* The game ends when we pick up the 2 cards and open the door that is closed

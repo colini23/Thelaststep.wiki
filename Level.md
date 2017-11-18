@@ -44,7 +44,18 @@ Room that is unlocked by getting the 2 cards
 
 
 
-## Collect tracks
+### Collect tracks
 
 
 There will be 3 different tracks in the apartment, if we get all of them, it will take us to unlock a secret door that is inside the apartment.
+
+
+### Open doors 
+
+
+
+During the adventure you will find different closed doors, you should look for keys to open it.
+
+
+
+

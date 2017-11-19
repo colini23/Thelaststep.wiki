@@ -1,4 +1,8 @@
+![](https://github.com/colini23/Thelaststep/blob/master/WikiResources/The_last_steep.PNG)
+
+
 ## Index
+
 
 * [Introduction ](https://github.com/colini23/Thelaststep/wiki/Introduction)
 

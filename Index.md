@@ -16,3 +16,5 @@
 
 * [Lore of the world ](https://github.com/colini23/Thelaststep/wiki/Lore-of-the-world)
 
+* [References](https://github.com/colini23/Thelaststep/wiki/References)
+

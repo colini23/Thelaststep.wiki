@@ -1,3 +1,5 @@
+# General Reference
+
 ![](https://github.com/colini23/Thelaststep/blob/master/References/Blade-Runner-2049-4-1024x426.jpg)
 
 ![](https://github.com/colini23/Thelaststep/blob/master/References/Blade-runner-2.jpg)
@@ -12,7 +14,46 @@
 ![](https://github.com/colini23/Thelaststep/blob/master/References/blade-runner-screenshot-1280x530.jpg)
 
 
-![](https://github.com/colini23/Thelaststep/blob/master/References/kblaster-original.jpg)
+# Corridor reference
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_pasillo.png)
+
+
+# Apartment reference  
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_apartamento.png)
+
+
+
+# Living room reference 
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_salon.png)
+
+
+
+# Bedroom reference 
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_habitacion.png)
+
+
+# Kitchen reference 
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_cocina.png)
+
+
+# Bathroom reference 
+
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_ba%C3%B1o.png)
+
+
+
+
+
 
 
 

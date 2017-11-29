@@ -50,6 +50,10 @@
 
 ![](https://github.com/colini23/Thelaststep/blob/master/References/referencias_ba%C3%B1o.png)
 
+# Enemy reference
+
+![](https://github.com/colini23/Thelaststep/blob/master/References/reference_enemy.png)
+
 
 
 

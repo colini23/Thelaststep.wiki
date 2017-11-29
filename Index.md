@@ -22,7 +22,8 @@
 
 * [Lore of the world ](https://github.com/colini23/Thelaststep/wiki/Lore-of-the-world)
 
+* [Concepts](https://github.com/colini23/Thelaststep/wiki/Concepts)
+
 * [References](https://github.com/colini23/Thelaststep/wiki/References)
 
-* [Concepts](https://github.com/colini23/Thelaststep/wiki/Concepts)
 

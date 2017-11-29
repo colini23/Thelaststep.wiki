@@ -24,3 +24,5 @@
 
 * [References](https://github.com/colini23/Thelaststep/wiki/References)
 
+* [Concepts](https://github.com/colini23/Thelaststep/wiki/Concepts)
+

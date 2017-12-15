@@ -17,4 +17,4 @@
 * He will need to find 2 cards on the apartment. 
 
 
-* With this cards he can unlock the cards.        
+* With this cards he can unlock the secret door.        

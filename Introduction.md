@@ -84,7 +84,7 @@ You will have to go from point A to point B collecting different tracks to be ab
 ## Synopsis
 
 
-John, one of the less prestigious detectives in Manhattan is hired to investigate the disappearance Veronica, a girl recently arrived in the city, all these tracks will take us into an apartment located in the marginal areas of the city.
+Deckard, one of the less prestigious detectives in Manhattan is hired to investigate the disappearance Veronica, a girl recently arrived in the city, all these tracks will take us into an apartment located in the marginal areas of the city.
 
 
 

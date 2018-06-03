@@ -8,6 +8,8 @@ It's a rainy day in Manhattan, all the tracks have taken you here, your last ste
 
 # [Game Document Design](https://github.com/colini23/Thelaststep/wiki/Index)
 
-Designer - Victor Lizaldre 
-
+Game Designer, 3D Artist - Victor Lizaldre 
 Contact - victorlizal23@gmail.com
+
+Programmer, VFX, Lighting - Joel Bertran 
+Contact - joel.bertran@gmail.com
